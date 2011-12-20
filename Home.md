@@ -22,13 +22,13 @@ ClojureCLR development closely tracks progress in the ClojureJVM project.  We in
 
 ### CLR Interop
 
-* [Basic CLR interop](Basic CLR interop)
-* [_ByRef_ and `params` parameters](ByRef and params)
-* [Working with enums](Working with enums)
-* [Loading assemblies](Loading assemblies)
-* [Specifying types](Specifying types)
-* [Calling generic methods](Calling generic methods)
-* [Defining types](Defining types)
+* [Basic CLR interop](Basic-CLR-interop)
+* [_ByRef_ and `params` parameters](ByRef-and-params)
+* [Working with enums](Working-with-enums)
+* [Loading assemblies](Loading-assemblies)
+* [Specifying types](Specifying-types)
+* [Calling generic methods](Calling-generic-methods)
+* [Defining types](Defining-types)
 
 
 
