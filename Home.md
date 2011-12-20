@@ -16,9 +16,9 @@ ClojureCLR development closely tracks progress in the ClojureJVM project.  We in
 
 ### Getting started
 
-* [Download binaries and start a REPL](wiki: Getting binaries)
-* [Getting started developing ClojureCLR](Getting source) 
-    * [Testing and building distributions](Testing and building distributions)
+* [Download binaries and start a REPL](Getting-binaries)
+* [Getting started developing ClojureCLR](Getting-source) 
+    * [Testing and building distributions](Testing-and-building-distributions)
 
 ### CLR Interop
 
