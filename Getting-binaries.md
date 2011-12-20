@@ -14,3 +14,7 @@ clojure-clr-RELEASE-TYPE-DOTNETVERSION.zip
 * (For some versions of Windows) Clear the ‘downloaded from the internet flag’ by right-clicking the zip file in the File Explorer and selecting the Unblock box.
 * Unzip.
 * Got to the directory you unzipped into, and start a REPL by running Clojure.Main.exe.
+
+## See also
+
+[Testing and building distributions](Testing and building distributions)
