@@ -16,19 +16,19 @@ ClojureCLR development closely tracks progress in the ClojureJVM project.  We in
 
 ### Getting started
 
-* [Download binaries and start a REPL](Getting-binaries)
-* [Getting started developing ClojureCLR](Getting-source) 
-    * [Testing and building distributions](Testing-and-building-distributions)
+* [Download binaries and start a REPL](wiki/Getting-binaries)
+* [Getting started developing ClojureCLR](wiki/Getting-source) 
+    * [Testing and building distributions](wiki/Testing-and-building-distributions)
 
 ### CLR Interop
 
 * [Basic CLR interop](wiki/Basic-CLR-interop)
-* [_ByRef_ and `params` parameters](ByRef-and-params)
-* [Working with enums](Working-with-enums)
-* [Loading assemblies](Loading-assemblies)
-* [Specifying types](Specifying-types)
-* [Calling generic methods](Calling-generic-methods)
-* [Defining types](Defining-types)
+* [_ByRef_ and `params` parameters](wiki/ByRef-and-params)
+* [Working with enums](wiki/Working-with-enums)
+* [Loading assemblies](wiki/Loading-assemblies)
+* [Specifying types](wiki/Specifying-types)
+* [Calling generic methods](wiki/Calling-generic-methods)
+* [Defining types](wiki/Defining-types)
 
 
 
