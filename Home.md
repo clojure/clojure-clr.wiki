@@ -22,7 +22,7 @@ ClojureCLR development closely tracks progress in the ClojureJVM project.  We in
 
 ### CLR Interop
 
-* [Basic CLR interop](Basic-CLR-interop)
+* [Basic CLR interop](wiki/Basic-CLR-interop)
 * [_ByRef_ and `params` parameters](ByRef-and-params)
 * [Working with enums](Working-with-enums)
 * [Loading assemblies](Loading-assemblies)
