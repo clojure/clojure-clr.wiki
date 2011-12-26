@@ -21,7 +21,7 @@ The generic method `Where` is overloaded with the following signatures.
     )
 
 
-When analyzing `(Enumerable/Where [1 2 3 4 5] even?)`, the `[1 2 3 4 5]` is a `clojure.lang.PersistentVector`, which supports `IEnumerable<Object>`and hence can match against the `IEnumerable<TSource>` in the first argument position.  The value of `even?` is a `clojure.lang.IFn`, specifically a `clojure.lang.AFn`, which provides support for reporting number of arguments and other necessities for type inferencing.  The mothod `even?` reports that it supports one argument and does not support two arguments.  Therefore, it supports casting to `Func<TSource, bool>` but not to `Func<TSource, int, bool>`, allowing discrimination between the two overloads.  (`Func<TSource, bool>` is a delegate for a method taking one argument of type `TSource` and returning a value of type 'bool'.)
+When analyzing `(Enumerable/Where [1 2 3 4 5] even?)`, the `[1 2 3 4 5]` is a `clojure.lang.PersistentVector`, which supports `IEnumerable<Object>`and hence can match against the `IEnumerable<TSource>` in the first argument position.  The value of `even?` is a `clojure.lang.IFn`, specifically a `clojure.lang.AFn`. In ClojureCLR, `clojure.lang.AFn` implements interfaces related to reporting the number of arguments supported in calls and to participating in generic type parameter inferencing.  The mothod `even?` reports that it supports one argument and does not support two arguments.  Therefore, it supports casting to `Func<TSource, bool>` but not to `Func<TSource, int, bool>`, allowing discrimination between the two overloads.  (`Func<TSource, bool>` is a delegate for a method taking one argument of type `TSource` and returning a value of type 'bool'.)
 
 If we had a function `f` that supports one and two arguments, the type inferencing illustrated in the previous example would not work.  
 
@@ -42,22 +42,31 @@ The first is preferable. However, when type inferencing does not suffice `sys-fu
 
     (def r2 (Enumerable/Range 1 10))
     (seq r2)                             ;=> (1 2 3 4 5 6 7 8 9 10)
-    (Enumerable/Where r2 even?)          ;=> FAILS!!!
+    (Enumerable/Where r2 even?)          ;=> (2 4 6 8 10)
 
-(I hope soon to make it so that it does not fail.)
+This used to fail due to problems with Range iterator conversions, but it works now.  However, I'll still use it as an example of how to use `sys-func`: 
 
-The problem is that the `Range` type does not support `IEnumerable<Object>`.  We can make this work with:
 
     (Enumerable/Where r2 (sys-func [Int32 Boolean] [x] (even? x)))
 
-The following might be preferable:
+BTW, the following might work if r2 did not support IEnumerable in some flavor but did support conversion to an `ISeq`:
 
     (Enumerable/Where (seq r2) (even? x))
 
 This works because the type implementing the sequence on `r2` _does_ support `IEnumerable<Object>`.
 
-There are some cases where you need to explicitly supply type arguments to a generic method.  This can be done with the `type-args` macro:
+There are some cases where you need to explicitly supply type arguments to a generic method.  For example, the following fails:
 
-    (def r2 (Enumerable/Repeat (type-args Int32) 2 5))
+    (def r3 (Enumerable/Repeat 2 5)   ;=> FAILS
+
+The error message states:
+
+> InvalidOperationException Late bound operations cannot be performed on types or
+methods for which ContainsGenericParameters is true.  System.Reflection.RuntimeM
+ethodInfo.ThrowNoInvokeException (:0)
+
+We can cause the type arguments on the `Repeat<T>` method to be filled in using the `type-args` macro:
+
+    (def r3 (Enumerable/Repeat (type-args Int32) 2 5))
                     ; use type-args to supply the type parameters to the generic method
     (seq r2)        ;=> (2 2 2 2 2)
