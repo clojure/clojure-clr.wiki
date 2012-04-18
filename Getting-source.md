@@ -15,4 +15,4 @@ For development work, you will need:
 * Build products are placed in the bin\ subdirectory. We support Debug and Release builds for .NET 3.5 and 4.0.
 * Make Clojure.Main your startup project.
 * If you want to run the compiler (Clojure.Compile) under the debugger, find the post-compile step on the Clojure.Compile project and copy the list of files there to the command-line args for debugging if you want to debug compiling the core .clj files.
-
+* The Clojure compiler looks for the Clojure libraries in either a) the current directory, b) the GAC, or c) another directory specified by the environment variable CLOJURE_LOAD_PATH. If your libraries aren't in one of these three places, it will balk.
