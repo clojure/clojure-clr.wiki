@@ -6,7 +6,7 @@ For development work, you will need:
 
 ## Steps
 
-* Check out the repo from the ClojureCLR Github site -- https://github.com/clojure/clojure -- or, better yet, fork the project  and go from there.
+* Check out the repo from the ClojureCLR Github site -- https://github.com/clojure/clojure-clr -- or, better yet, fork the project  and go from there.
 * Download a zip of the DLR 1.0 DLLs.  Download [libs2.zip](https://github.com/downloads/clojure/clojure-clr/lib2.zip) from the Download area of the Github site and put in the `lib\` subdirectory of the project. 
 * Use the NuGet package manager to install NUnit into the Clojure.Tests project.
 
