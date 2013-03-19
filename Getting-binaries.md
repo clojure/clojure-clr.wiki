@@ -1,4 +1,4 @@
-To get a REPL running quickly, download a binary distribution from https://github.com/clojure/clojure-clr/downloads.  (Github will soon discontinue file downloads--the Download button already has disappeared.  We'll select an alternative soon.)
+To get a REPL running quickly, download a binary distribution from https://sourceforge.net/projects/clojureclr/files/.
 
 Binary distributions are labeled:
 
