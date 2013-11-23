@@ -16,8 +16,8 @@ ClojureCLR development closely tracks progress in the ClojureJVM project.  We in
 ### Getting started
 
 * [Download binaries and start a REPL](wiki/Getting-binaries)
-* [Using ClojureCLR in a C# project](wiki/using-in-csharp)
-* [Developing ClojureCLR]
+* [Using ClojureCLR in a C# project](wiki/Using-ClojureCLR-in-a-C%23-project)
+* [Developing ClojureCLR](wiki/Developing-ClojureCLR)
 
 
 ### CLR Interop
