@@ -6,7 +6,6 @@ See the [Clojure web site](http://www.clojure.org) for more information on Cloju
 
 * Implement a feature-complete Clojure on top of CLR/DLR.
 * Stay as close as possible to the JVM implementation.
-* Spawn a cottage industry of people making Visual Studio extensions for Clojure, porting clojure-contrib libraries, etc.
  
 ## Status
 
@@ -17,8 +16,9 @@ ClojureCLR development closely tracks progress in the ClojureJVM project.  We in
 ### Getting started
 
 * [Download binaries and start a REPL](wiki/Getting-binaries)
-* [Getting started developing ClojureCLR](wiki/Getting-source) 
-    * [Testing and building distributions](wiki/Testing-and-building-distributions)
+* [Using ClojureCLR in a C# project](wiki/using-in-csharp)
+* [Developing ClojureCLR]
+
 
 ### CLR Interop
 
