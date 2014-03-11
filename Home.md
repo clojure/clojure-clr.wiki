@@ -11,6 +11,12 @@ See the [Clojure web site](http://www.clojure.org) for more information on Cloju
 
 ClojureCLR development closely tracks progress in the ClojureJVM project.  We index many of our commits directly to commits in  the Clojure repo, so it should be easy to track our progress. We try to be within a week or so of development milestones on the main Clojure project. 
 
+## Discussion, bugs, etc.
+
+The ClojureCLR mailing list at https://groups.google.com/forum/#!forum/clojure-clr can be used for questions, comments, suggestions, etc., specifically related to ClojureCLR.  (The regular Clojure forum can be used for generic Clojure and ClojureJVM-specific questions.)
+
+Bugs, requests for enhancements and similar can be posted at http://dev.clojure.org/jira/browse/CLJCLR .
+
 ## Wiki pages
 
 ### Getting started
