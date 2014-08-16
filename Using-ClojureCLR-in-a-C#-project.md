@@ -4,7 +4,7 @@ To use ClojureCLR in a C# project, include the ClojureCLR runtime via NuGet.  Th
 
 The package includes runtimes for .Net 3.5 and 4.0.  ClojureCLR is packaged in the single file `Clojure.dll` that contains the runtime.  (The many DLLs required have been ILMerge'd.)  Also, the DLLs are signed so that they can be included in signed projects.
 
-Also included in the package are ClojureMain.exe and ClojureCompile.exe.  They are in the tools\ subdirectory.
+Also included in the package are Clojure.Main.exe and Clojure.Compile.exe.  They are in the tools\ subdirectory.
 
 In general, one should not call any methods from the clojure.lang.X classes directly, even those in clojure.lang.RT, which provides runtime support for the Clojure core functions.  For example, RT.load supports clojure-core/load, but the CLojure load function does input massaging and other work around the call to RT.load.
 
