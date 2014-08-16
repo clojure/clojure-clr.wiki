@@ -60,3 +60,5 @@ Note: |-quoting defined in ClojureCLR differs from the similar mechanism in Comm
 Note: |-quoting prevents characters so quoted from stopping the scan of a token.  However, post-scanning steps for violations such as starting with a digit or containing a non-initial colon are still performed.
 
 Note: If printing a symbol with `*print-dup*` true, a symbol with namespace name or symbol name that contain 'bad' characters will be |-quoted.
+
+Note: To turn off |-quoting just bind the dynamic Var `*allow-symbol-escape*` to false and invoke the reader.
