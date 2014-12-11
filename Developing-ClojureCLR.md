@@ -35,7 +35,8 @@ The value for `/p:Configuration` can be any of
 The value for `/target`can be any of
 
 * `Build` — just build the designated configuration
-* `Test` — build and run the clojure test suite. This includes compiling various genclass and protocols needed for the testing.
+* `Test` — build and run the clojure test suite. This includes compiling various genclass and protocols needed for the testing.  Does not do generative tests.
+* `TestGen`  — Same as `Test` except it runs the generative tests.
 * `Dist` — build and copy to the `dist\` folder the necessary files to run ClojureCLR (not including the test_clojure files)
 * `ILMerge`  — build an ILMerge'd DLL for distribution
 
