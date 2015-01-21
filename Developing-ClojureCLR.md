@@ -53,7 +53,7 @@ There are two ways to run the Clojure test suite, by hand and by command.
 ## By hand
 
 1. Get a REPL by starting Clojure.Main.
-2. Execute `(load "clojure/run_tests_i")` and stand back.
+2. Execute `(load "clojure/run_test_i")` and stand back.
 3. When the tests complete, you will be left at the REPL prompt.
 
 ## By command
