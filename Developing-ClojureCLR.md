@@ -19,11 +19,11 @@ If you are using Visual Studio, you should be able to figure this out.
 
 It is also possible to build from the command-line.  This likely will be necessary if you are developing under Mono.
 
-   `MSBuild.exe build.proj /target:XXX /p:Configuration="Debug 3.5" /p:Platform="Any CPU"`
+   `MSBuild.exe build.proj /target:XXX /p:Configuration="Debug 4.0" /p:Platform="Any CPU" /p:DirectLinking="true"`
       
 If you are compiling under Mono, use
 
-   `xbuild build.proj /target:XXX /p:Configuration="Debug 3.5" /p:Platform="Any CPU" /p:Runtime="Mono"`
+   `xbuild build.proj /target:XXX /p:Configuration="Debug 4.0" /p:Platform="Any CPU" /p:Runtime="Mono"`
 
 The value for `/p:Configuration` can be any of
 
@@ -39,6 +39,8 @@ The value for `/target`can be any of
 * `TestGen`  — Same as `Test` except it runs the generative tests.
 * `Dist` — build and copy to the `dist\` folder the necessary files to run ClojureCLR (not including the test_clojure files)
 * `ILMerge`  — build an ILMerge'd DLL for distribution
+
+The value for `/p:DirectLinking` can be either `"true"` or `"false"`.  This controls whether direct (static) linking is used in the build.
 
 # Signing
 
