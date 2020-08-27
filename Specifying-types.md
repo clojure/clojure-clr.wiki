@@ -26,7 +26,7 @@ There is a special interaction of |-quoting with / used to separate namespace fr
     (namespace 'ab|cd/ef|gh)               ;=> nil
     (name 'ab|cd/ef|gh)                    ;=> "abcd/efgh"
     (namespace 'ab/cd|ef/gh|ij)            ;=> "ab"
-    (name 'ab/cd|ef/gh|ij) => "cdef/ghij"  ;=>
+    (name 'ab/cd|ef/gh|ij)                 ;=> "cdef/ghij"
 
 Though the vertical bars need only surround troublesome characters, I think it is more readable to quote the entire namespace name and or symbol name.  Thus, for the two examples immediately above, you should prefer
 
