@@ -34,7 +34,7 @@ Though the vertical bars need only surround troublesome characters, I think it i
 
 > `ab/|cdef/ghij|` instead of `ab/cd|ef/gh|ij`
 
-With this mechanism can we make a symbol referring to a type such as:
+With this mechanism we can make a symbol referring to a type such as:
     (|com.myco.mytype+nested, MyAssembly, Version=1.3.0.0, Culture=neutral, PublicKeyToken=b14a123334343434|/DoSomething x y)
 
 or
