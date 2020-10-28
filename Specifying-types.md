@@ -5,7 +5,7 @@ Aside from these special cases, Clojure uses symbols to name types in two ways:
 * a package-qualified symbol (one containing periods internally) is taken to name the Java class with the same character sequence
 * a namespace may contain a mapping from a symbol to a Java class, via `import`
 
-_Resolving_ a symbol is the process of determining the value of a symbol during evalution.
+_Resolving_ a symbol is the process of determining the value of a symbol during evaluation.
 
 Identifying types via symbol names works reasonably well for Java because package-qualified class names are lexically compatible with symbols.
 
