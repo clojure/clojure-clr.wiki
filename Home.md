@@ -1,21 +1,25 @@
-ClojureCLR is a native implementation of Clojure on Microsoft’s .Net Framework, programmed in C# and using Microsoft's Dynamic Language Runtime (DLR).
+ClojureCLR is a native implementation of Clojure targeting on .Net.
 
-See the [Clojure web site](http://www.clojure.org) for more information on Clojure.
+The main executables (REPLs) target:
 
-## Goals
+* .Net Framework 4.6.1 and later
+* .Net Core 3.1
+* .Net 5.0
 
-* Implement a feature-complete Clojure on top of CLR/DLR.
-* Stay as close as possible to the JVM implementation.
- 
-## Status
+The ClojureCLR library for inclusion in other projects targets
 
-ClojureCLR development closely tracks progress in the ClojureJVM project.  We index many of our commits directly to commits in  the Clojure repo, so it should be easy to track our progress. We try to be within a week or so of development milestones on the main Clojure project. 
+* .Net Standard 2.0
+* .Net Standard 2.1
+
+ClojureCLR aims to be a feature-complete port of Clojure.  Its development closely tracks progress in the Clojure(JVM) project.  Many commits map directly to commits in the Clojure repo.  Our versioning also mirrors that of Clojure, so it should be easy to track our progress.   We aim to be behind Clojure releases by no more than four to eight weeks.  (Though there have been exceptions.  Sorry.)
 
 ## Discussion, bugs, etc.
 
-The ClojureCLR mailing list at https://groups.google.com/forum/#!forum/clojure-clr can be used for questions, comments, suggestions, etc., specifically related to ClojureCLR.  (The regular Clojure forum can be used for generic Clojure and ClojureJVM-specific questions.)
+* [ClojureCLR Google group](https://groups.google.com/g/clojure-clr):   Questions, comments, suggestions, etc., specifically related to ClojureCLR.  The regular [Clojure group](https://groups.google.com/g/clojure) and [ClojureScript group](https://groups.google.com/g/clojurescript) are useful for general Clojure(Script) usage questions.
+* [Gitter CLR chat room](https://gitter.im/clojure-clr/community): another forum for discussion.
+* [Bug reports](https://clojure.atlassian.net/jira/software/c/projects/CLJCLR/issues). Bug reports, requests for enhancements, etc. should be posted here.
 
-Bugs, requests for enhancements and similar can be posted at http://dev.clojure.org/jira/browse/CLJCLR .
+General Clojure documentation is available at [clojure.org](https://clojure.org/).  ClojureCLR-specific information is found in this wiki.
 
 ## Wiki pages
 
