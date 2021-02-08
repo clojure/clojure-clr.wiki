@@ -25,7 +25,7 @@ General Clojure documentation is available at [clojure.org](https://clojure.org/
 
 ### Getting started
 
-* [Download binaries and start a REPL](wiki/Getting-binaries)
+* [[Getting started|Getting-started]]
 * [Using ClojureCLR in a C# project](wiki/Using-ClojureCLR-in-a-C%23-project)
 * [Developing ClojureCLR](wiki/Developing-ClojureCLR)
 
