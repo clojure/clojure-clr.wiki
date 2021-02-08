@@ -1,66 +1,47 @@
-For development work, you will need:
+# Developing ClojureCLR
 
-* .Net 4.0
-* Optional: Visual Studio 2010 or 2012 (Express edition not supported)
-* [NuGet](http://nuget.org) installed in VS for package management
+For development work, you will need the .Net SDK of your choice and whatever C# development tools make you happy.
 
-You can check out the repo from the ClojureCLR Github site -- https://github.com/clojure/clojure-clr -- or, better yet, fork the project  and go from there.
+The repo is at [https://github.com/clojure/clojure-clr](https://github.com/clojure/clojure-clr).
 
-## Tips
+We'll assume you can get the code up in your development environment of choice.  Building should be straightforward.
 
-* Build products are placed in the `bin\` subdirectory. We support Debug and Release builds for .NET 3.5 and 4.0.
-* Make `Clojure.Main` your startup project.
-* If you want to run the compiler (`Clojure.Compile`) under the debugger, find the post-compile step on the Clojure.Compile project and copy the list of files there to the command-line args for debugging if you want to debug compiling the core .clj files.
-* The Clojure compiler looks for the Clojure libraries in either a) the current directory, b) the GAC, or c) another directory specified by the environment variable CLOJURE_LOAD_PATH. If your libraries aren't in one of these three places, it will balk.
+## Project layout
 
-# Building
+Clojure/Clojure.sln points to the various projects that make up ClojureCLR, all located in the Clojure subdirectory.
 
-If you are using Visual Studio, you should be able to figure this out.
+* Clojure -- contains the data structures, compiler, runtime support that make up the backbone of the project.
+* Clojure.Source -- contains Clojure source such as core.clj that provide the rest of the Clojure environment.
+* Clojure.Main -- REPL, for .Net Core 3.1 and .Net 5.0
+* Clojure.Main461 -- REPL targeting .Net Framework 4.6.1.
+* Clojure.Compile -- program that compiles Clojure source files specified on the command line.  Framework 4.6.1 only. 
+* Clojure.Tests -- contains the Clojure source for tests of the Clojure environment
+* Csharp.Tests -- NUnit tests for some of the basic data structures and runtime support.
 
-It is also possible to build from the command-line.  This likely will be necessary if you are developing under Mono.
+## Tasks
 
-   `MSBuild.exe build.proj /target:XXX /p:Configuration="Debug 4.0" /p:Platform="Any CPU" /p:DirectLinking="true"`
-      
-If you are compiling under Mono, use
+You can build the solution and run the NUnit tests by any method you like.  Running the Clojure tests and performing other tasks is best done via MSBuild.   Your working directory should be <root>/Clojure.
 
-   `xbuild build.proj /target:XXX /p:Configuration="Debug 4.0" /p:Platform="Any CPU" /p:Runtime="Mono"`
+```
+MSBuild.exe build.proj -t:<Task> <arguments>
+```
 
-The value for `/p:Configuration` can be any of
+The tasks you should know about:
 
-* “Debug 3.5”
-* “Release 3.5”
-* “Debug 4.0”
-* “Release 4.0”
+* `-t:Build`
+* `-t:Rebuild`
+* `-t:Clean`
+* `-t:Test -p:TestTargetFramework=X`       # where `X` is one of `net461`, `netcoreapp3.1`, or `net5.0`  (default) -- runs most of the Clojure tests
+* `-t:TestGen -p:TestTargetFramework=X`    # where `X` is one of `net461`, `netcoreapp3.1`, or `net5.0`  (default) -- runs the Clojure 'generative' tests
 
-The value for `/target`can be any of
+On any of these, you can specify
 
-* `Build` — just build the designated configuration
-* `Test` — build and run the clojure test suite. This includes compiling various genclass and protocols needed for the testing.  Does not do generative tests.
-* `TestGen`  — Same as `Test` except it runs the generative tests.
-* `Dist` — build and copy to the `dist\` folder the necessary files to run ClojureCLR (not including the test_clojure files)
-* `ILMerge`  — build an ILMerge'd DLL for distribution
+```
+-p:Configuration=Debug
+-p:Configuration=Release
+```
+`Debug` is the default.
 
-The value for `/p:DirectLinking` can be either `"true"` or `"false"`.  This controls whether direct (static) linking is used in the build.
+The value for `-p:DirectLinking` can be either `"true"` or `"false"`.  This controls whether direct (static) linking is used in the build.
 
-# Signing
-
-To sign Clojure.dll, set the environment variable `CLOJURE_SNK` to the location of your .SNK file.
-
-# Testing
-
-Most of the tests that ship with Clojure(JVM) run. Those that don’t make sense on ClojureCLR have been edited out.
-
-There are two ways to run the Clojure test suite, by hand and by command.
-
-## By hand
-
-1. Get a REPL by starting Clojure.Main.
-2. Execute `(load "clojure/run_test_i")` and stand back.
-3. When the tests complete, you will be left at the REPL prompt.
-
-## By command
-
-1. Bring up a Visual Studio Command Prompt Window. 
-2. Change directory to the root directory for the ClojureCLR solution. 
-3. Use MSBuild or xbuild with the target `test`, using the command-line parameters described above.
-
+See `docs/Preparing-a-release.md` if you want to learn about building Nuget packages or zipfiles for distribution.
