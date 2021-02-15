@@ -16,10 +16,15 @@ Tools can be installed globally or locally.  I'll discuss global installation he
 If you are installing a pre-release version (or want an older version) you will need to provide the version explicitly, e.g., 
 
 > `dotnet tool install --global --version 1.10.0-alpha1 Clojure.Main`
+> `dotnet tool install --global --version 1.10.0-beta1 Clojure.Main`
+
+as appropriate.
 
 Then you can start the REPL via:
 
->  `clojure.main`
+>  `Clojure.Main`
+
+(Case-sensitive on *nix systems, apparently.)
 
 See [_Tutorial: Install and use a .NET global tool using the .NET CLI_](https://docs.microsoft.com/en-us/dotnet/core/tools/global-tools-how-to-use) and  [_Tutorial: Install and use a .NET local tool using the .NET CLI_](https://docs.microsoft.com/en-us/dotnet/core/tools/local-tools-how-to-use) for more details on installing, updating, local vs global, etc. for dotnet tools.
 
