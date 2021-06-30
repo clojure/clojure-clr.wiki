@@ -119,4 +119,4 @@ For example,
 
 ### Properties
 
-At present, we do not support properties.
+At present, we do not support properties directly, but properties generate methods of the property name, prefixed by `get_` or `set_` respectively.
