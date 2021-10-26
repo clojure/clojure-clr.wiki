@@ -27,6 +27,8 @@ All the basic functions for interop mentioned on http://clojure.org/java_interop
 
 Most of the array interop functions work.
 
+Note that, in CLR, the names of nested classes are separated from their containing classes with a `+`, as in `Classname+NestedClassName`, rather than with a `$`, as the JVM uses.
+
 The things not implemented yet (and perhaps never):
 
 * `bean`
