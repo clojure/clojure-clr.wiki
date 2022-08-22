@@ -1,8 +1,8 @@
 # Getting started
 
-There are distinct ways of getting started for .Net Core 3.1 and .Net 5 versus .Net Framework 4.6.1 (and later).
+There are distinct ways of getting started for .Net Core 3.1 and .Net 5/6 versus .Net Framework 4.6.2 (and later).
 
-## Getting an executable (REPL) for .Net Core 3.1 and .Net 5.0.
+## Getting an executable (REPL) for .Net Core 3.1, .Net 5.0, and .Net 6.0
 
 You can either get a zip from Sourceforge with all the code you need or install ClojureCLRE as a dotnet tool.
 
@@ -15,8 +15,8 @@ Tools can be installed globally or locally.  I'll discuss global installation he
 
 If you are installing a pre-release version (or want an older version) you will need to provide the version explicitly, e.g., 
 
-> `dotnet tool install --global --version 1.10.0-alpha1 Clojure.Main`
-> `dotnet tool install --global --version 1.10.0-beta1 Clojure.Main`
+> `dotnet tool install --global --version 1.11.0-alpha1 Clojure.Main`
+> `dotnet tool install --global --version 1.11.0-beta1 Clojure.Main`
 
 as appropriate.
 
@@ -34,6 +34,7 @@ From [https://sourceforge.net/projects/clojureclr/](https://sourceforge.net/proj
 
 >    clojure-clr-1.10.0-Release-netcoreapp3.1.zip  
 >    clojure-clr-1.10.0-Release-net5.0.zip 
+>    clojure-clr-1.10.0-Release-net6.0.zip 
 
 Unzip it somewhere, put that place in your path if you like.  You can start the REPL via either one of:
 
@@ -42,11 +43,11 @@ Unzip it somewhere, put that place in your path if you like.  You can start the 
    
 Note that there is no Clojure.Compile.exe for these frameworks.
 
-## Getting an executable (REPL) for .Net Framework (4.6.1 and later)
+## Getting an executable (REPL) for .Net Framework (4.6.2 and later)
 
 From [https://sourceforge.net/projects/clojureclr/](https://sourceforge.net/projects/clojureclr/), download the appropriate version for the desired framework, e.g.,
 
->   `clojure-clr-1.10.0-Release-net4.6.1.zip`  
+>   `clojure-clr-1.10.0-Release-net4.6.2.zip`  
 
 Unzip it somewhere, put that in your path if you like.  You can run either of
 
@@ -55,6 +56,6 @@ Unzip it somewhere, put that in your path if you like.  You can run either of
   
 ## Project development
 
-If you want only library support in the form of Clojure.dll and supporting files, say as dependency for C#/F# project, you can just download the Nuget package for Clojure. [https://www.nuget.org/packages/Clojure/].   Clojure.dll and related are targeted for netstandard2.0 and netstandard2.1 and so should run on .Net Framework 4.6.1 and above, .Net Core 3.1, and .Net 5.0  
+If you want only library support in the form of Clojure.dll and supporting files, say as dependency for C#/F# project, you can just download the Nuget package for Clojure. [https://www.nuget.org/packages/Clojure/].   Clojure.dll and related are targeted for netstandard2.0 and netstandard2.1 and so should run on .Net Framework 4.6.1 and above, .Net Core 3.1, .Net 5.0, and .Net 6.0.  
 
 (Unlike past distributions before 1.10, this package no longer has Clojure.Main.exe and Clojure.Compile.exe in a tools subdirectory that you have to move around. See above for getting a REPL.)
