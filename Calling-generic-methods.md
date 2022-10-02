@@ -69,4 +69,4 @@ We can cause the type arguments on the `Repeat<T>` method to be filled in using 
 
     (def r3 (Enumerable/Repeat (type-args Int32) 2 5))
                     ; use type-args to supply the type parameters to the generic method
-    (seq r2)        ;=> (2 2 2 2 2)
+    (seq r3)        ;=> (2 2 2 2 2)
