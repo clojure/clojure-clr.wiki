@@ -12,7 +12,7 @@ Clojure/Clojure.sln points to the various projects that make up ClojureCLR, all 
 
 * Clojure -- contains the data structures, compiler, runtime support that make up the backbone of the project.
 * Clojure.Source -- contains Clojure source such as core.clj that provide the rest of the Clojure environment.
-* Clojure.Main -- REPL, for .Net Core 3.1 and .Net 5.0
+* Clojure.Main -- REPL, for .Net Core 3.1, .Net 6.0, and .Net 7.0
 * Clojure.Main461 -- REPL targeting .Net Framework 4.6.1.
 * Clojure.Compile -- program that compiles Clojure source files specified on the command line.  Framework 4.6.1 only. 
 * Clojure.Tests -- contains the Clojure source for tests of the Clojure environment
@@ -30,9 +30,9 @@ The tasks you should know about:
 
 * `-t:Build`
 * `-t:Rebuild`
-* `-t:Clean`
-* `-t:Test -p:TestTargetFramework=X`       # where `X` is one of `net461`, `netcoreapp3.1`, or `net5.0`  (default) -- runs most of the Clojure tests
-* `-t:TestGen -p:TestTargetFramework=X`    # where `X` is one of `net461`, `netcoreapp3.1`, or `net5.0`  (default) -- runs the Clojure 'generative' tests
+* `-t:DeepClean`  # gets rid of the artifacts that even 
+* `-t:Test -p:TestTargetFramework=X`       # where `X` is one of `net462`, `netcoreapp3.1`, `net6.0` (default), or `net7.0` -- runs most of the Clojure tests
+* `-t:TestGen -p:TestTargetFramework=X`    # where `X` is one of `net462`, `netcoreapp3.1`, `net6.0` (default), or `net7.0` -- runs the Clojure 'generative' tests
 
 On any of these, you can specify
 
