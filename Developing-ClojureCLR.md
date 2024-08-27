@@ -1,6 +1,6 @@
 # Developing ClojureCLR
 
-For development work, you will need the .Net SDK of your choice and whatever C# development tools make you happy.
+For development work, you will need the .NET SDK of your choice and whatever C# development tools make you happy.
 
 The repo is at [https://github.com/clojure/clojure-clr](https://github.com/clojure/clojure-clr).
 
@@ -12,8 +12,8 @@ Clojure/Clojure.sln points to the various projects that make up ClojureCLR, all 
 
 * Clojure -- contains the data structures, compiler, runtime support that make up the backbone of the project.
 * Clojure.Source -- contains Clojure source such as core.clj that provide the rest of the Clojure environment.
-* Clojure.Main -- REPL, for .Net Core 3.1, .Net 6.0, and .Net 7.0
-* Clojure.Main461 -- REPL targeting .Net Framework 4.6.1.
+* Clojure.Main -- REPL for .NET 6.0, and .NET 8.0
+* Clojure.Main461 -- REPL targeting .NET Framework 4.6.1.
 * Clojure.Compile -- program that compiles Clojure source files specified on the command line.  Framework 4.6.1 only. 
 * Clojure.Tests -- contains the Clojure source for tests of the Clojure environment
 * Csharp.Tests -- NUnit tests for some of the basic data structures and runtime support.
@@ -31,8 +31,8 @@ The tasks you should know about:
 * `-t:Build`
 * `-t:Rebuild`
 * `-t:DeepClean`  # gets rid of the artifacts that even 
-* `-t:Test -p:TestTargetFramework=X`       # where `X` is one of `net462`, `netcoreapp3.1`, `net6.0` (default), or `net7.0` -- runs most of the Clojure tests
-* `-t:TestGen -p:TestTargetFramework=X`    # where `X` is one of `net462`, `netcoreapp3.1`, `net6.0` (default), or `net7.0` -- runs the Clojure 'generative' tests
+* `-t:Test -p:TestTargetFramework=X`       # where `X` is one of `net462`, `net6.0`, or `net8.0` (default) -- runs most of the Clojure tests
+* `-t:TestGen -p:TestTargetFramework=X`    # where `X` is one of `net462`, `net6.0`, or `net8.0` (default) -- runs the Clojure 'generative' tests
 
 On any of these, you can specify
 
