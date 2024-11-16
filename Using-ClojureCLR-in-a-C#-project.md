@@ -1,4 +1,4 @@
-To use ClojureCLR in a C# project, include the ClojureCLR libary pacakge via NuGet.  The repo is at http://www.nuget.org/packages/Clojure/.  From the NuGet console:
+To use ClojureCLR in a C# project, include the ClojureCLR library package via NuGet.  The repo is at http://www.nuget.org/packages/Clojure/.  From the NuGet console:
 
 `Install-Package Clojure`
 
