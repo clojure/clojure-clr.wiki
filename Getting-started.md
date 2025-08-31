@@ -2,23 +2,27 @@
 
 There are distinct ways of getting started for .Net Core 3.1 and .Net 5/6 versus .Net Framework 4.6.2 (and later).
 
-## Getting an executable (REPL) for .Net Core 3.1, .Net 5.0, and .Net 6.0
+## Getting an executable (REPL) for .Net 6.0 and up
 
-You can either get a zip from Sourceforge with all the code you need or install ClojureCLRE as a dotnet tool.
+The easiest and recommended method is to install ClojureCLR as a a dotnet tool.  Or you can get a zip from Sourceforge and do whatever you like. 
 
 ### Installing ClojureCLR as a dotnet tool
 
 There is a Nuget package of Clojure.Main as an installable tool.
 Tools can be installed globally or locally.  I'll discuss global installation here.
 
-> `dotnet tool install --global Clojure.Main`
+> `dotnet tool install -g Clojure.Main`
 
 If you are installing a pre-release version (or want an older version) you will need to provide the version explicitly, e.g., 
 
-> `dotnet tool install --global --version 1.11.0-alpha1 Clojure.Main`
-> `dotnet tool install --global --version 1.11.0-beta1 Clojure.Main`
+> `dotnet tool install -g --version 1.11.0-alpha1 Clojure.Main`
+> `dotnet tool install -g --version 1.11.0-beta1 Clojure.Main`
 
 as appropriate.
+
+For a regular release, if you have a previous release installed, you might be able to do:
+
+> `dotnet tool update -g Clojure.Main`
 
 Then you can start the REPL via:
 
