@@ -4,11 +4,11 @@ There are distinct ways of getting started for .Net Core 3.1 and .Net 5/6 versus
 
 ## Getting an executable (REPL) for .Net 6.0 and up
 
-The easiest and recommended method is to install ClojureCLR as a a dotnet tool.  Or you can get a zip from Sourceforge and do whatever you like. 
+The easiest and recommended method is to install `ClojureCLR` as a `dotnet` tool.  Or you can get a zip from Sourceforge and do whatever you like. 
 
 ### Installing ClojureCLR as a dotnet tool
 
-There is a Nuget package of Clojure.Main as an installable tool.
+There is a `Nuget` package of `Clojure.Main` as an installable tool.
 Tools can be installed globally or locally.  I'll discuss global installation here.
 
 > `dotnet tool install -g Clojure.Main`
@@ -60,6 +60,6 @@ Unzip it somewhere, put that in your path if you like.  You can run either of
   
 ## Project development
 
-If you want only library support in the form of Clojure.dll and supporting files, say as dependency for C#/F# project, you can just download the Nuget package for Clojure. [https://www.nuget.org/packages/Clojure/].   Clojure.dll and related are targeted for netstandard2.0 and netstandard2.1 and so should run on .Net Framework 4.6.1 and above, .Net Core 3.1, .Net 5.0, and .Net 6.0.  
+If you want only library support in the form of `Clojure.dll` and supporting files, say as dependency for `C#`/`F#` project, you can just download the `Nuget` package for `Clojure`. [https://www.nuget.org/packages/Clojure/]. `Clojure.dll` and related are targeted for netstandard2.0 and netstandard2.1 and so should run on .Net Framework 4.6.1 and above, .Net Core 3.1, .Net 5.0, and .Net 6.0.  
 
-(Unlike past distributions before 1.10, this package no longer has Clojure.Main.exe and Clojure.Compile.exe in a tools subdirectory that you have to move around. See above for getting a REPL.)
+(Unlike past distributions before 1.10, this package no longer has `Clojure.Main.exe` and `Clojure.Compile.exe` in a tools subdirectory that you have to move around. See above for getting a REPL.)
